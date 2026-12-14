@@ -8,3 +8,8 @@ serah-terima/
 serah-terima.zip
 compose.yaml.tetap
 laporan-test.xml
+
+.coverage
+coverage.xml
+
+laporan-integrasi.xml
